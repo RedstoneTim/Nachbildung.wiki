@@ -83,7 +83,7 @@ So to start, create a new object with a name.
 Then, add a regex which will check whether a step name should be counted towards this statistic. The regex will be matched against the entire string, so a regex of `b` will only match `b`, not `banana`. If you're not familiar with regex and you don't want to learn it, you can start by separating each value with `|`. To test whether your regex works, you can use services like [RegExr](https://regexr.com/).
 ```json
 {
-    "name": "SSC"
+    "name": "SSC",
     "steps": [
         {
             "name": "EOEdge",
