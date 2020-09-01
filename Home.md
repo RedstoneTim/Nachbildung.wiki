@@ -2,6 +2,6 @@
 Some good starting points:
 * What is this for?
 * [How do I install it?](Installation)
-* [How do I create a reconstruction?](Creating reconstructions)
+* [How do I create a reconstruction?](Creating_reconstructions)
 * [I have a question/issue](FAQ)
 * [No, I want to know where I can *tell* you about it](https://github.com/RedstoneTim/Nachbildung/issues)
