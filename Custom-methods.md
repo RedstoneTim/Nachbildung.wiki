@@ -1,4 +1,4 @@
-This article will explain how to create custom methods.
+This article will explain how to create custom methods. Methods are used for generating statistics.
 
 # Existing methods
 But first, we'll go through all the existing methods so you know what exists and how statistics for them should be structured.
@@ -60,3 +60,53 @@ Since **[Petrus](https://www.speedsolving.com/wiki/index.php/Petrus_Method)** us
 * **Right block**
 * **OLS**
 * **PLL**
+
+# Creating new methods
+For creating a new method, create a .json file with any name in the `methods` folder, which should be next to the .jar. You need to be familiar with [JSON](https://www.json.org/) for this.  
+As an example, we'll create a file for [SSC](https://www.speedsolving.com/wiki/index.php/SSC) here.  
+The first value you have to provide is the displayed name, a string following the key "name":
+```json
+{
+    "name": "SSC"
+}
+```
+Then, you can define the steps, under the key "steps" with an array as a value:
+```json
+{
+    "name": "SSC"
+    "steps": [...]
+}
+```
+Each of these steps can either be an object or a string. Objects are custom and unique to this method while strings are used for shared steps and link to a file in `common_method_substeps`.  
+Firstly, we'll look at how you can create new objects:  
+So to start, create a new object with a name.  
+Then, add a regex which will check whether a step name should be counted towards this statistic. The regex will be matched against the entire string, so a regex of `b` will only match `b`, not `banana`. If you're not familiar with regex and you don't want to learn it, you can start by separating each value with `|`. To test whether your regex works, you can use services like [RegExr](https://regexr.com/).
+```json
+{
+    "name": "SSC"
+    "steps": [
+        {
+            "name": "EOEdge",
+            "regex": "EO|EOEdge|Edge"
+        },
+        {
+            "name": "CO",
+            "regex": "Pseudo (pair|triplet)|OL5C"
+        },
+        {
+            "name": "CP",
+            "regex": "CP|PBLC"
+        },
+        {
+            "name": "L8E",
+            "regex": "EZD|L8E|LEE"
+        }
+    ]
+}
+```
+For using common substeps (F2L, LL, PLL, Right block, Pair OLS, RB OLS), you can just put a string instead of the object pointing to its identifier. I won't go over creating common substeps here, but it's basically the same as creating a normal substep except that you put it in its own file and also have a identifier, which is only used for identification purposes and can be the same as the name (e.g. RB OLS just shows as OLS, but if you want to link to it, you have to use "RB OLS").  
+Now everything is basically done. However, you can also add auto fill steps. However, they're optional and **will** change in a future update, so you don't really need them. They are used for automatically filling empty step names when the setting is activated. For creating the names, add an array with the key "auto_fill_steps" and the strings for the step names that should be added. It may look like this:
+```json
+"auto_fill_steps": [ "EOEdge", "Pseudo pair", "Pseudo triplet", "OL5C", "CP", "L8E" ]
+```
+And this is it, you've now created your own method for custom statistics.
