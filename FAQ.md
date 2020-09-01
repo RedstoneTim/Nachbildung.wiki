@@ -1,4 +1,4 @@
-Here's a collection of some common asked questions and the answers:
+Here's a collection of some frequently asked questions and the answers:
 
 * Q: I have a good suggestion, where can I tell you?  
   A: [Here](https://github.com/RedstoneTim/Nachbildung/issues).
