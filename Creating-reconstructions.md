@@ -1,4 +1,4 @@
-To create a new reconstruction, firstly go to "New" and then click on "New".  
+To create a new reconstruction, firstly go to "File" and then click on "New".  
 
 # Reconstruction settings
 This will give you a few settings:
