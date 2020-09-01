@@ -8,7 +8,7 @@ As long as you have Java installed, the operating system shouldn't matter.
 Download the newest .zip from the [releases page](https://github.com/RedstoneTim/Nachbildung/releases). Unzip it, preferably in the folder where you want to store the program. This should give you a file called Nachbildung.jar and two folders, methods and common_method_substeps. The program **won't run** if you don't have these two folders.
 
 # Starting the program
-Start the program by simply double clicking the Nachbildung.jar file **or** using the command line. For the latter, go to the directory where the files are located, type `java -jar Nachbildung.jar` and press enter.
+Start the program by simply double clicking the Nachbildung.jar file **or** using the command line. For the latter, go to the directory where the files are located, type `java -jar Nachbildung.jar` and press enter. After starting the program, a window should appear. Also, after closing the program, a file called options.json will be created which will contain all saved settings.
 
 # It isn't working
 [Open a new issue](https://github.com/RedstoneTim/Nachbildung/issues/new) and I'll try my best to help you.
