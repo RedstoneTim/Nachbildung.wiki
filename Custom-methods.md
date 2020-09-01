@@ -73,7 +73,7 @@ The first value you have to provide is the displayed name, a string following th
 Then, you can define the steps, under the key "steps" with an array as a value:
 ```json
 {
-    "name": "SSC"
+    "name": "SSC",
     "steps": [...]
 }
 ```
