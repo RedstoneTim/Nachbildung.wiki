@@ -11,7 +11,7 @@ This will give you a few settings:
 * FPS: The FPS of the video, may be set to any value if not used.
 * Time input type: Either `Total time needed`, `Total frames needed`, `Time at start` or `Frame at start`. Times with frames are calculated using the given FPS. "Total" means that the time you give indicates the duration of the step, "at start" means that the time you give indicates the point in time when the step started. For the former, the last time may be left out to let the program calculate it so that the full solve time is reached.
 * Solution separator: Standard is ",". It is used to separate the data for each step. For more information on this, keep on reading.
-* Auto fill steps: Currently work in progress. It automatically fills in the step names for you when you leave them blank. The functionality of this option may be changed in the future. If you unsure, just leave it disabled for now.
+* Auto fill steps: Currently work in progress. It automatically fills in the step names for you when you leave them blank. The functionality of this option may be changed in the future. If you are unsure, just leave it disabled for now.
 
 *Note that solver, details and competition form the title of the reconstruction in the format "Solver - Details - Competition".*
 
