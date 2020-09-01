@@ -19,10 +19,10 @@ Here's a collection of some frequently asked questions and the answers:
 * Q: What about other puzzles?  
   A: Not going to add those any time soon, at least not until ACN has good support for them.
 * Q: Is this malware?  
-  A: No, but don't sue me if it is. If you don't believe me, use some kind of virtual machine to run this or look through the source and compile it yourself.
-* Q: Can I modify/copy/redistribute this?
+  A: No, but don't sue me if it is. If you don't believe me, use some kind of virtual machine to run this or look through the [source code](https://github.com/RedstoneTim/Nachbildung) and compile it yourself.
+* Q: Can I modify/copy/redistribute this?  
   A: Read the [license](https://github.com/RedstoneTim/Nachbildung/blob/master/LICENSE), please.
 * Q: What about a version for mobile?  
   A: Not any time soon.
-* Q: Why did you code this useless program?
+* Q: Why did you code this useless program?  
   A: No idea.
