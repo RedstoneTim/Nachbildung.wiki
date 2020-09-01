@@ -3,7 +3,7 @@ To create a new reconstruction, firstly go to "File" and then click on "New".
 # Reconstruction settings
 This will give you a few settings:
 * Solver: Name of the solver.
-* Details: Details about the reconstruction, e.g. "9.42 OH WR average" or just "4.73 single".
+* Details: Details about the reconstruction, e.g. "9.42 OH WR average" or "4.73 single".
 * Competition: The competition where the solve(s) happened. If it was not official, just put "Unofficial".
 * Video link: Link to the video of the solve(s). May be left empty.
 * Puzzle: The used puzzle (currently only nxnxns), standard is 3x3x3.
