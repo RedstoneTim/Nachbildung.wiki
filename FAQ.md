@@ -24,5 +24,7 @@ Here's a collection of some frequently asked questions and the answers:
   A: Read the [license](https://github.com/RedstoneTim/Nachbildung/blob/master/LICENSE), please.
 * Q: What about a version for mobile?  
   A: Not any time soon.
+* Q: Can I help you or support you somehow?  
+  A: I don't think I currently need any help, though feel free to fork the repository and expand the program, while following the terms of the license. You can also help to improve the program by [creating reports about issues](https://github.com/issues) and support me by letting me know that you like my work, e.g. by telling me or adding a small *Reconstructed using Nachbildung* notice at the end of your reconstruction. (The latter is definitely not mandatory, but I would feel cool if you did that.)
 * Q: Why did you code this useless program?  
   A: No idea.
