@@ -3,7 +3,7 @@ This article will explain how to create custom methods. Methods are used for gen
 # Existing methods
 But first, we'll go through all the existing methods so you know what exists and how statistics for them should be structured.
 ## CFOP
-**[CFOP](https://www.speedsolving.com/wiki/index.php/CFOP_method)** is the method used by default because it's the method most used by the community and so the most often reconstructed one (not because it's the best one, because it isn't). The following steps, following existing conventions, are used for statistics:
+**[CFOP](https://www.speedsolving.com/wiki/index.php/CFOP_method)** is the method used by default because it's the method most used by the community and so the most often reconstructed one (not because it's the best one). The following steps, following existing conventions, are used for statistics:
 * **F2L:** All of F2L, including Cross and the pairs. Pairs are given in the form "1st pair".
 * **LL:** The last layer, usually OLL and PLL.
 * **Cross+1:** Cross and the first pair, also includes XCross, XXCross etc.
