@@ -4,4 +4,4 @@ Some good starting points:
 * [How do I install it?](Installation)
 * [How do I create a reconstruction?](Creating-reconstructions)
 * [FAQ](FAQ)
-* [I have a question/issue](https://github.com/RedstoneTim/Nachbildung/issues)
+* [I have a question/issue/suggestion](https://github.com/RedstoneTim/Nachbildung/issues)
