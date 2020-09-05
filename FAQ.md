@@ -18,10 +18,12 @@ Here's a collection of some frequently asked questions and the answers:
   A: At some point maybe. Until then, use [Tao Yu's AlgType](https://github.com/tao-yu/AlgType).
 * Q: What about other puzzles?  
   A: Not going to add those any time soon, at least not until ACN has good support for them.
+* Q: Why the name "Nachbildung"?  
+  A: Because I'm German and /x/ is a fun sound for most English speakers.
 * Q: Is this malware?  
   A: No, but don't sue me if it is. If you don't believe me, use some kind of virtual machine to run this or look through the [source code](https://github.com/RedstoneTim/Nachbildung) and compile it yourself.
 * Q: Can I modify/copy/redistribute this?  
-  A: Read the [license](https://github.com/RedstoneTim/Nachbildung/blob/master/LICENSE), please.
+  A: Please read the [license](https://github.com/RedstoneTim/Nachbildung/blob/master/LICENSE).
 * Q: What about a version for mobile?  
   A: Not any time soon.
 * Q: Can I help you or support you somehow?  
