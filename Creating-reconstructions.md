@@ -39,17 +39,20 @@ There are four kinds of special steps: Comment, Inspection, Penalty and Offset
 * Offset is also not that hard. If you're a competent reconstructor (i.e. not me), you actually won't even need this. All it does is offset all subsequent moves by the given rotations if you give it a name of Offset and don't set any time (leave it blank). This can be useful if you can't see the solve from the solver's perspective, though I guess you could also just mirror it in your head.
 
 ## Example
-Finally, the following is an example of a [Simon Kalhofer's Unofficial 9.39 ZZ OH solve](https://youtu.be/9lvTUTOilR0?t=32) in this notation, using the "Time at start" time input type:
+Finally, the following is an example of a [Joseph Tudor's 8.04 PR single](https://youtu.be/adytLrmTXS8) in this notation, using the "Time at start" time input type:
 
 ```
-,x y',Inspection
-43.69,z' r' U r R U' F' D R' D,EOLine
-45.86,z U R' U' R U R R U' R' U',Left square
-47.39,R U' R' U R U' R' (U z'),Left pair
-48.26,U' R' U R U' U' R,Right square
-49.26,R U' R',Right pair
-49.83,R U' R' D R' U' R D' R' R' U R' U' R' U2' R' U2',ZBLL
+,y2,Offset
+,x2 y,Inspection
+8.35,U' M U l' L' D' R U L2 D2,EOCross
+10.32,x x' U' L U L' U' L U L' U' L U L',1st pair
+11.46,U' R' U2 R U2' l' B l,2nd pair
+12.56,x x' U' L' R U' R',3rd pair
+14.28,U L, 4th pair
+14.53,U U' M2 U M U U M' U M2,PLL
 ```
+
+Also have a look at the [exports](https://pastebin.com/pNrSQCMx) and the [video of me reconstructing the solve](https://youtu.be/unha-KLxRCI).  
 
 # Saving and exporting your reconstruction
 To save your reconstruction, go to "File" and either "Save" (will save to the current file or make you choose one if it hasn't been saved yet) or "Save as..." (will make you choose a file location). A file in .json format will be created which contains your reconstruction. To import it at a later point, go to "File", "Open..." and select it.  
